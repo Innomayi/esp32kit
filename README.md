@@ -1,5 +1,6 @@
 # esp32kit
 | S.No.|	Project Name	| Components Used		|
+| --------------- | ------------------ |
 | 1	| WiFi Home Automation |	ESP32, Relay Module, Smartphone		Home appliances are controlled through WiFi using a mobile phone |
 | 2	| IoT Weather Monitor |	ESP32, DHT11 Sensor		Temperature and humidity values are monitored and displayed online |
 | 3 | ESP32 Touch Sensor Control	| ESP32, Touch Sensor, LED		LED is controlled using touch sensing |
@@ -22,16 +23,3 @@
 | 20 |	Smart Light Intensity Monitor	| ESP32, LDR Sensor, OLED Display		Light intensity levels are monitored and displayed digitally |
 
 
-
-| Component       | Arduino UNO Pin    |
-| --------------- | ------------------ |
-| Button 5 sec    | 2                  |
-| Button 10 sec   | 3                  |
-| Button 15 sec   | 4                  |
-| Button 20 sec   | 5                  |
-| Relay Sanitizer | 6                  |
-| Relay UV        | 7                  |
-| Buzzer          | 8                  |
-| HC-SR04 Trigger | 9                  |
-| HC-SR04 Echo    | 10                 |
-| I2C LCD         | A4 (SDA), A5 (SCL) |
