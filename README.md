@@ -1,6 +1,6 @@
 # esp32kit
 | S.No.|	Project Name	| Components Used		|
-| --------------- | ------------------ |
+| -----|---------- | ------------------ |
 | 1	| WiFi Home Automation |	ESP32, Relay Module, Smartphone		Home appliances are controlled through WiFi using a mobile phone |
 | 2	| IoT Weather Monitor |	ESP32, DHT11 Sensor		Temperature and humidity values are monitored and displayed online |
 | 3 | ESP32 Touch Sensor Control	| ESP32, Touch Sensor, LED		LED is controlled using touch sensing |
