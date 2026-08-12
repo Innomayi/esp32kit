@@ -20,3 +20,16 @@
 | 18 |	ESP32 Weather Monitoring System |	ESP32, DHT11 Sensor, OLED Display		Temperature and humidity are monitored live | 
 | 19 |	Smart Rain Alert System	| ESP32, Rain Sensor		Rain detection alert is generated automatically |
 | 20 |	Smart Light Intensity Monitor	| ESP32, LDR Sensor, OLED Display		Light intensity levels are monitored and displayed digitally |
+
+
+
+| Button 5 sec    | 2                  |
+| Button 10 sec   | 3                  |
+| Button 15 sec   | 4                  |
+| Button 20 sec   | 5                  |
+| Relay Sanitizer | 6                  |
+| Relay UV        | 7                  |
+| Buzzer          | 8                  |
+| HC-SR04 Trigger | 9                  |
+| HC-SR04 Echo    | 10                 |
+| I2C LCD         | A4 (SDA), A5 (SCL) |
