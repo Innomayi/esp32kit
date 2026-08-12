@@ -23,6 +23,8 @@
 
 
 
+| Component       | Arduino UNO Pin    |
+| --------------- | ------------------ |
 | Button 5 sec    | 2                  |
 | Button 10 sec   | 3                  |
 | Button 15 sec   | 4                  |
